@@ -46,7 +46,7 @@ export const vi = {
   experience: {
     title: "Kinh nghiệm",
     careerVision:
-      "Lộ trình nghề nghiệp: AI Engineer Intern -> AI Solution Consultant & Presales -> Technical Lead – AI Implementation & Solutions.",
+      "Lộ trình nghề nghiệp: AI Engineer Intern -> AI Solution Specialist & Consultant -> Technical Lead – AI Implementation & Solutions.",
     items: [
       {
         title: "Technical Lead – AI Implementation & Solutions",
@@ -59,7 +59,7 @@ export const vi = {
         ],
       },
       {
-        title: "AI Solution Consultant & Presales",
+        title: "AI Solution Specialist & Consultant",
         organization: "FPT Telecom International (FTI)",
         period: "07/2025 – 10/2026",
         bullets: [

@@ -46,7 +46,7 @@ export const en = {
   experience: {
     title: "Experience",
     careerVision:
-      "Career trajectory: AI Engineer Intern -> AI Solution Consultant & Presales -> Technical Lead – AI Implementation & Solutions.",
+      "Career trajectory: AI Engineer Intern -> AI Solution Specialist & Consultant -> Technical Lead – AI Implementation & Solutions.",
     items: [
       {
         title: "Technical Lead – AI Implementation & Solutions",
@@ -59,7 +59,7 @@ export const en = {
         ],
       },
       {
-        title: "AI Solution Consultant & Presales",
+        title: "AI Solution Specialist & Consultant",
         organization: "FPT Telecom International (FTI)",
         period: "07/2025 – 10/2026",
         bullets: [

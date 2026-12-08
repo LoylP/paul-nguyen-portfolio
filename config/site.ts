@@ -1,4 +1,4 @@
-export const CONTACT_EMAIL = "nhphuc183@gmail.com";
+export const CONTACT_EMAIL = "nguyenhoangphuc.work1803@gmail.com";
 export const LINKEDIN_URL = "https://www.linkedin.com/in/phucnh-ai/";
 export const ENGLISH_LEVEL = "Add English proficiency level";
 export const CV_PATH = "/resume/Resume_NguyenHoangPhuc.pdf";
